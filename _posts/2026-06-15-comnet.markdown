@@ -1,7 +1,7 @@
 ---
 layout: post
-title:  "CoMNet: A MedNeXt-CorrDiff Framework for Multi-Site Brain Tumor Segmentation"
-date:   2026-06-15 22:21:59 +00:00
+title:  "Prediction-Level Image Harmonization for Multi-Site Brain Tumor Segmentation"
+date:   2026-12-19 22:21:59 +00:00
 image: /images/seg_mask.png
 categories: preprint
 author: "Michael Evans"
@@ -10,7 +10,7 @@ venue: "arXiv"
 arxiv:
 code:
 slides:
-paper: https://arxiv.org/abs/2606.15305
+paper:
 video:
 pdf: /pdfs/comnet.pdf
 ---
