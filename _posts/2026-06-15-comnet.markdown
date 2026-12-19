@@ -12,5 +12,5 @@ code:
 slides:
 paper:
 video:
-pdf: /pdfs/comnet.pdf
+pdf: /pdfs/prediction_level_harmonization.pdf
 ---
