@@ -1,8 +1,8 @@
 ---
 layout: post
 title:  "Prediction-Level Image Harmonization for Multi-Site Brain Tumor Segmentation"
-date:   2026-12-19 22:21:59 +00:00
-image: /images/seg_mask.png
+date:   2026-12-18 22:21:59 +00:00
+image: /images/pred_img_harm.png
 categories: preprint
 author: "Michael Evans"
 authors: <strong>Michael L. Evans</strong>, MD Fayaz Bin Hossen, MD Shibly Sadique, Walia Farzana, and Khan M. Iftekharuddin
